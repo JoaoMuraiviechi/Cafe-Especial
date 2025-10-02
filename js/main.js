@@ -9,6 +9,8 @@ $(document).ready(function(){
     })
 
 $('#telefone').mask('(00) 00000-0000');
+$('#cpf').mask('000.000.000-00', { placeholder: '123.456.789-00' });
+$('#cep').mask('00000-000', { placeholder: '01234-567' });
 
     $('#nome').attr('placeholder', 'seu nome');
     $('#telefone').attr('placeholder', '(21) 91234-5678');
@@ -22,6 +24,12 @@ $('#telefone').mask('(00) 00000-0000');
             },
             telefone: {
                 required: true
+            },
+            cpf: { 
+                required: true 
+            },
+            cep: { 
+                required: true 
             },
             email: {
                 required: true,
@@ -38,11 +46,14 @@ $('#telefone').mask('(00) 00000-0000');
             nome: 'Por favor, insira seu nome',
             telefone: 'Por favor, insira seu telefone',
             email: 'Por favor, insira um e-mail válido',
+            cpf: 'Por favor, insira seu CPF',
+            cep: 'Por favor, insira seu CEP',
             mensagem: 'Por favor, insira uma mensagem' 
             
         },
         submitHandler: function(form){
-            console.log(form);
+            alert("Sua requisição foi enviada com sucesso!");
+            form.reset();
         },
         invalidHandler: function(evento, validador) {
                 let camposIncorretos = validador.numberOfInvalids();

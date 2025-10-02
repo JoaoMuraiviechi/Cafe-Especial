@@ -190,33 +190,41 @@
     </section>
 
 <section id="contato">
-        <div class="container">
-            <h2>Entre em Contato</h2>
-            <form>
-                <div class="form-campo">
-                    <label for="nome">Nome</label>
-                    <input type="text" id="nome" name="nome">
-                </div>
-                <div class="form-campo">
-                    <label for="telefone">Telefone</label>
-                    <input type="tel" id="telefone" name="telefone">
-                </div>
-                <div class="form-campo">
-                    <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email">
-                </div>
-                <div class="form-campo">
-                    <label for="cafe-interesse">Produto de interesse:</label>
-                    <input type="text" id="cafe-interesse" name="cafeDeInteresse">
-                </div>
-                <div class="form-campo">
-                    <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" name="mensagem"></textarea>
-                </div>
-                <button type="submit">Enviar</button>
-            </form>
-        </div>
-    </section>
+    <div class="container">
+        <h2>Entre em Contato</h2>
+        <form id="contact-form">
+            <div class="form-campo">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="nome" placeholder="Seu nome">
+            </div>
+            <div class="form-campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com">
+            </div>
+            <div class="form-campo">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(21) 91234-5678">
+            </div>
+            <div class="form-campo">
+                <label for="cpf">CPF</label>
+                <input type="text" id="cpf" name="cpf" placeholder="123.456.789-00">
+            </div>
+            <div class="form-campo">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep" name="cep" placeholder="01234-567">
+            </div>
+            <div class="form-campo">
+                <label for="cafe-interesse">Cafe do seu interesse</label>
+                <input type="text" id="cafe-interesse" name="cafe-interesse" readonly>
+            </div>
+            <div class="form-campo">
+                <label for="message">mensagem</label>
+                <textarea id="message" name="mensagem" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</section>
     <footer>
         <div class="container container-flex">
             <p>
