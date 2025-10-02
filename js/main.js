@@ -30,7 +30,7 @@ $('#telefone').mask('(00) 00000-0000');
             mensagem: {
                 required: true
             },
-            veiculoDeInteresse: {
+            cafeDeInteresse: {
                 required: false
             }
         }, 
